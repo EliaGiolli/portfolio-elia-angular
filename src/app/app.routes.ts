@@ -13,10 +13,6 @@ export const routes: Routes = [
         loadComponent: () => import('./features/homepage/homepage').then(m => m.Homepage)
       },
       {
-        path: 'about',
-        loadComponent: () => import('./features/about/about-me/about-me').then(m => m.AboutComponent)
-      },
-      {
         // Landing page for projects (shows the two choice cards)
         path: 'projects',
         loadComponent: () => import('./features/projects/projects-layout/projects-layout').then(m => m.ProjectsLayout),

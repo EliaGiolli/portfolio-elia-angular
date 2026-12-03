@@ -1,0 +1,30 @@
+<section class="linkedin-cta" aria-labelledby="linkedin-cta-heading">
+  <app-card icon="linkedin" [iconSize]="32">
+    <h2 card-header id="linkedin-cta-heading">Let's Connect on LinkedIn</h2>
+
+    <div card-body>
+      <p>
+        Hiring an Angular front-end engineer or looking for someone who pairs
+        clean UI architecture with strong systems troubleshooting? Connect with
+        me on LinkedIn to follow my latest work, or reach out directly through
+        the contact form.
+      </p>
+    </div>
+
+    <div card-footer class="cta-actions">
+      <app-button
+        variant="primary"
+        href="https://linkedin.com/in/eliagiolli"
+        ariaLabel="Connect with Elia Giolli on LinkedIn"
+      >
+        <app-icon name="linkedin" [size]="18" tone="current" [decorative]="true" />
+        Connect on LinkedIn
+        <span class="sr-only"> (opens in a new tab)</span>
+      </app-button>
+
+      <app-button variant="secondary" link="/contacts">
+        Contact me
+      </app-button>
+    </div>
+  </app-card>
+</section>

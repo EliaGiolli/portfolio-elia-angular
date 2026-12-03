@@ -1,0 +1,20 @@
+<section class="coding-skills" aria-labelledby="coding-skills-heading">
+  <header class="skills-header">
+    <p class="eyebrow">Tech Stack</p>
+    <h2 id="coding-skills-heading">Front-End Engineering Skills</h2>
+  </header>
+
+  <ul class="skills-grid">
+    @for (skill of skills; track skill.slug) {
+      <li class="skill-item" [appTooltip]="skill.label">
+        <app-icon
+          [name]="skill.slug"
+          [size]="28"
+          badge
+          [decorative]="true"
+        />
+        <span class="skill-label">{{ skill.label }}</span>
+      </li>
+    }
+  </ul>
+</section>

@@ -1,15 +1,17 @@
 import { Component, inject } from '@angular/core';
-import { IconComponent } from '../../shared/components/icon/icon';
-import { Button } from '../../shared/components/button/button';
-import { TooltipDirective } from '../../core/directives/tooltip.directive';
 import { SeoService } from '../../core/services/seo.service';
+import { CodingSkills } from './coding-skills/coding-skills';
+import { HeroSection } from './hero-section/hero-section';
+import { LinkedinCta } from './linkedin-cta/linkedin-cta';
+import { ProjectsPreview } from './projects-preview/projects-preview';
 
 @Component({
   selector: 'app-homepage',
   imports: [
-    IconComponent, 
-    Button, 
-    TooltipDirective
+    HeroSection,
+    CodingSkills,
+    ProjectsPreview,
+    LinkedinCta,
   ],
   templateUrl: './homepage.html',
   styleUrl: './homepage.css',
@@ -19,9 +21,9 @@ export class Homepage {
 
   constructor() {
     this.seo.update({
-      title: 'Elia Giolli — Full-Stack Developer',
+      title: 'Elia Giolli — Angular Front-End Developer',
       description:
-        'Portfolio of Elia Giolli: full-stack projects built with Angular, React, Next.js, Node.js and NestJS, focused on accessibility and performance.',
+        'Portfolio of Elia Giolli: Angular front-end projects built with Signals, TypeScript, SSR, and accessible UI architecture.',
       path: '/'
     });
   }
