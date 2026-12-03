@@ -3,7 +3,6 @@ import { RenderMode, ServerRoute } from '@angular/ssr';
 export const serverRoutes: ServerRoute[] = [
   // Static pages: prerendered to HTML at build time.
   { path: '', renderMode: RenderMode.Prerender },
-  { path: 'about', renderMode: RenderMode.Prerender },
   { path: 'projects', renderMode: RenderMode.Prerender },
   { path: 'projects/frontend', renderMode: RenderMode.Prerender },
   { path: 'projects/backend', renderMode: RenderMode.Prerender },

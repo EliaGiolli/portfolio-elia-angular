@@ -1,0 +1,47 @@
+<section class="projects-preview" aria-labelledby="projects-preview-heading">
+  <header class="preview-header">
+    <div class="preview-titles">
+      <p class="eyebrow">Selected Angular Work</p>
+      <h2 id="projects-preview-heading">Built with Angular</h2>
+    </div>
+
+    <app-button variant="ghost" link="/projects">
+      View all projects
+    </app-button>
+  </header>
+
+  <app-card-grid minColumnWidth="300px" gap="var(--space-5)">
+    @for (project of angularProjects(); track project.id) {
+      <li>
+        <app-card class="project-card" icon="angular">
+          <h3 card-header>{{ project.project_name }}</h3>
+
+          <div card-body>
+            <p>{{ project.description }}</p>
+
+            <div class="tech-stack-icons">
+              @for (tech of project.technologies; track tech) {
+                <app-icon
+                  [name]="tech.toLowerCase().trim()"
+                  [appTooltip]="label(tech)"
+                  [size]="28"
+                  badge
+                  [decorative]="true"
+                />
+              }
+            </div>
+          </div>
+
+          <div card-footer>
+            <app-button
+              variant="secondary"
+              [link]="['/projects', project.tech_stack.toLowerCase(), project.id]"
+            >
+              View Details
+            </app-button>
+          </div>
+        </app-card>
+      </li>
+    }
+  </app-card-grid>
+</section>

@@ -259,6 +259,30 @@ export const projects: ProjectsTypes[] = [
             "Destructive actions go through a confirm dialog, results and threshold alerts arrive as toasts, and the interface is built on shadcn/ui and Radix with dark and light themes."
         ]
     },
+    {
+        "id": 12,
+        "project_name": "Portfolio — Angular 21",
+        "img_path": "",
+        "description": "Personal developer portfolio built with Angular 21, Signals, Zod runtime validation, and Express 5 SSR with hybrid prerendering.",
+        "technologies": ["angular", "typescript", "zod"],
+        "technologies_detail": ["angular", "typescript", "css", "zod", "express", "vercel"],
+        "core_tech": "angular",
+        "github_link": "https://github.com/EliaGiolli/portfolio-elia-angular",
+        "demo_link": "https://portfolio-elia-angular.vercel.app/",
+        "tech_stack": TechStack.frontend,
+        "role": "Solo developer",
+        "year": 2026,
+        "summary": [
+            "Personal portfolio built with Angular 21 standalone components, Signals and computed() state (with no RxJS for application state), and Zod 4 runtime validation.",
+            "Uses hybrid rendering with @angular/ssr and Express 5: static routes are prerendered at build time, while dynamic project detail and 404 routes render per request with real HTTP 404 responses."
+        ],
+        "highlights": [
+            "Single-direction state architecture: Zod validates the project catalogue at startup and feeds Signal-based computed views in ProjectService.",
+            "Hybrid SSR with Express 5: static routes prerendered, dynamic :id and wildcard routes rendered per request, flagging real 404s through REQUEST_CONTEXT.",
+            "Per-page SEO metadata via SeoService managing document title, meta description, Open Graph, Twitter cards, and canonical links.",
+            "Accessibility-first layout with a single <main> landmark, skip link, semantic lists and sections, decorative icon handling, and Vitest coverage."
+        ]
+    },
 ];
 
 /**
